@@ -1,0 +1,12 @@
+[package]
+name = "playback"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.101"
+bpaf = "0.9.23"
+chrono = "0.4.43"
+regex-lite = "0.1.9"
+sqlite = "0.37.0"
+tinyjson = "2.5.1"
+ureq = { version = "3.2.0", features = ["multipart"] }
